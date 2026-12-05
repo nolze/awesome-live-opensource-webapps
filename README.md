@@ -57,6 +57,8 @@ A curated list of awesome *live and in use* web apps with open-sourced code. Lea
   Repology is a service which monitors a lot of package repositories and other sources and aggregates data on software package versions, reporting new releases and packaging problems.
 - **Sentry** <https://sentry.io> - [getsentry/sentry](https://github.com/getsentry/sentry) (Python, Django, TypeScript, React)
   Application monitoring platform for error tracking and performance.
+- **SiteWatcher** <https://monitoring.kurkov.dev/demo> - [NikKurkov/sitewatcher](https://github.com/NikKurkov/sitewatcher) (Python, Django, JavaScript)
+  A live public status dashboard showing website uptime, response-time history and expiry checks.
 - **Supabase Studio** <https://app.supabase.com> - [supabase/supabase](https://github.com/supabase/supabase) (TypeScript, React, Next.js)
   Open-source Firebase alternative; Studio is the web console for projects.
 - **WordPress** <https://wordpress.org/> - [WordPress/WordPress](https://github.com/WordPress/WordPress) (PHP, JavaScript)
